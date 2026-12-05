@@ -41,7 +41,7 @@
     "@babel/traverse": "^7.26.10",
     "brace-expansion": "^5.0.12",
     "cookie": "^0.7.1",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "dompurify": "^3.4.17",
     "express": "^4.21.2",
     "http-proxy-middleware": "^2.0.10",
